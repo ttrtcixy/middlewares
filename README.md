@@ -2,7 +2,7 @@
 
 Small collection of HTTP middlewares for `net/http`.
 
-Russian version: [README.ru.md](./README.ru.md)
+[Russian](./README.ru.md)
 
 ## What it does
 
